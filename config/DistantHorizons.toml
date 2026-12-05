@@ -683,7 +683,7 @@ _version = 5
 				# Note:
 				# Some DH settings will be disabled and/or changed to improve 
 				# visuals when DH rendering is disabled.
-				ignoredDimensionCsv = "minecraft:the_nether,minecraft:the_end"
+				ignoredDimensionCsv = ""
 				#
 				# Requires a restart to change. 
 				#  
@@ -802,7 +802,7 @@ _version = 5
 				# 
 				# Lowest Quality: HEIGHT_MAP
 				# Highest Quality: PIXEL_ART
-				verticalQuality = "LOW"
+				verticalQuality = "HIGH"
 				#
 				# The radius of the mod's render distance. (measured in chunks)
 				# 
